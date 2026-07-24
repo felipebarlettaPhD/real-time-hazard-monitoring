@@ -1,0 +1,20 @@
+# Dados privados
+*.rds
+*.RDS
+*.RData
+
+# R e RStudio
+.Rhistory
+.Ruserdata
+.Rproj.user/
+*.Rproj
+
+# Deploy do Shiny
+rsconnect/
+
+# Arquivos temporários
+.DS_Store
+Thumbs.db
+*~
+.#*
+\#*\#
